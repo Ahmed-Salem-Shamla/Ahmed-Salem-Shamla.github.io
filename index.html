@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Salem Shamla | مشاريعي</title>
+  <meta name="description" content="Ahmed Salem Shamla, full-stack developer: mobile apps, websites and dashboards. See my projects Wasl, Easy Shop and Easy Note, and get in touch.">
+  <meta name="author" content="Ahmed Salem Shamla">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1222" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://ahmed-salem-shamla.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ahmed Salem Shamla | My projects">
+  <meta property="og:description" content="Full-stack developer: mobile apps, websites and dashboards. Wasl, Easy Shop and Easy Note.">
+  <meta property="og:url" content="https://ahmed-salem-shamla.github.io/">
+  <meta property="og:image" content="https://ahmed-salem-shamla.github.io/assets/img/wasl.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="750">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/ahmed.webp" type="image/webp">
+  <link rel="preload" href="assets/fonts/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Salem Shamla",
+    "jobTitle": "Full-stack developer",
+    "url": "https://ahmed-salem-shamla.github.io/",
+    "sameAs": [
+      "https://github.com/Ahmed-Salem-Shamla",
+      "https://www.linkedin.com/in/ahmedsalemshamla"
+    ]
+  }
+  </script>
+  <script>
+    // Language and theme before first paint: saved choice, then the browser.
+    (function () {
+      var root = document.documentElement;
+      var lang = null, theme = null;
+      try { lang = localStorage.getItem('ass:language'); theme = localStorage.getItem('ass:theme'); } catch (e) {}
+      if (!lang) lang = (navigator.language || 'en').slice(0, 2) === 'ar' ? 'ar' : 'en';
+      root.lang = lang;
+      root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#projects"><span data-l="ar">تخطَّ إلى المشاريع</span><span data-l="en">Skip to projects</span></a>
+
+  <header class="top">
+    <div class="wrap top__bar">
+      <button class="pill" type="button" id="lang-toggle">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+        <span data-l="ar" lang="en">English</span><span data-l="en" lang="ar">العربية</span>
+      </button>
+      <button class="pill pill--icon" type="button" id="theme-toggle">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <span class="sr"><span data-l="ar">تبديل المظهر</span><span data-l="en">Switch theme</span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro wrap" aria-labelledby="name">
+      <img class="intro__photo" src="assets/img/ahmed.webp" width="160" height="160" alt="">
+      <h1 id="name"><span data-l="ar">أحمد سالم شملة</span><span data-l="en">Ahmed Salem Shamla</span></h1>
+      <p class="intro__role">
+        <span data-l="ar">مطوّر برمجيات متكامل: تطبيقات جوال، ومواقع، ولوحات تحكم</span>
+        <span data-l="en">Full-stack developer: mobile apps, websites and dashboards</span>
+      </p>
+      <ul class="tags" aria-label="Skills">
+        <li>Flutter</li><li>ASP.NET Core</li><li>Next.js</li><li>SQL Server</li><li>Firebase</li>
+      </ul>
+      <a class="button" href="https://wa.me/970595332854" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2.4 2.6 4.7 5 5l1.3-1.3 2 .8-.5 1.8c-4.1.4-8.5-4-8.1-8.1l1.8-.5.8 2z"/></svg>
+        <span data-l="ar">تواصل معي على واتساب</span><span data-l="en">Message me on WhatsApp</span>
+      </a>
+    </section>
+
+    <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title"><span data-l="ar">مشاريعي</span><span data-l="en">My projects</span></h2>
+
+      <article class="card">
+        <a class="card__link" href="https://ahmed-salem-shamla.github.io/chat-app-site/" data-ar-href="https://ahmed-salem-shamla.github.io/chat-app-site/ar/">
+          <img src="assets/img/wasl.webp" width="960" height="600" alt="" loading="lazy">
+          <div class="card__body">
+            <h3><span data-l="ar">وصل</span><span data-l="en">Wasl</span></h3>
+            <p>
+              <span data-l="ar">تطبيق محادثات فورية مع علامات القراءة والإشعارات، ولوحة تحكم للإدارة.</span>
+              <span data-l="en">A real-time chat app with read receipts and notifications, plus an admin dashboard.</span>
+            </p>
+            <span class="card__more"><span data-l="ar">شاهد المشروع</span><span data-l="en">View the project</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a class="card__link" href="https://ahmed-salem-shamla.github.io/easy-shop/" data-ar-href="https://ahmed-salem-shamla.github.io/easy-shop/ar/">
+          <img src="assets/img/easy-shop.webp" width="960" height="600" alt="" loading="lazy">
+          <div class="card__body">
+            <h3 lang="en">Easy Shop</h3>
+            <p>
+              <span data-l="ar">متجر إلكتروني متكامل: تطبيق للمتسوّقين، ولوحة تحكم لصاحب المتجر، متصلان لحظة بلحظة.</span>
+              <span data-l="en">A complete online store: a shopping app and a store dashboard, kept in sync live.</span>
+            </p>
+            <span class="card__more"><span data-l="ar">شاهد المشروع</span><span data-l="en">View the project</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a class="card__link" href="https://ahmed-salem-shamla.github.io/easy-note-site/" data-ar-href="https://ahmed-salem-shamla.github.io/easy-note-site/ar/">
+          <img src="assets/img/easy-note.webp" width="960" height="600" alt="" loading="lazy">
+          <div class="card__body">
+            <h3 lang="en">Easy Note</h3>
+            <p>
+              <span data-l="ar">تطبيق ملاحظات بسيط وخاص: مجلدات ومفضلة وبحث وسلة محذوفات، وكل شيء على جوالك.</span>
+              <span data-l="en">A simple, private notes app: folders, favorites, search and a trash, all on your phone.</span>
+            </p>
+            <span class="card__more"><span data-l="ar">شاهد المشروع</span><span data-l="en">View the project</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+      </article>
+    </section>
+
+    <section class="links wrap" aria-labelledby="links-title">
+      <h2 id="links-title"><span data-l="ar">تواصل معي</span><span data-l="en">Get in touch</span></h2>
+      <ul class="link-list">
+        <li><a href="https://wa.me/970595332854" target="_blank" rel="noopener noreferrer"><span data-l="ar">واتساب</span><span data-l="en">WhatsApp</span><span class="link-list__value" dir="ltr">+970 595 332 854</span></a></li>
+        <li><a href="mailto:ahmed.salem.shamla@gmail.com"><span data-l="ar">البريد الإلكتروني</span><span data-l="en">Email</span><span class="link-list__value" dir="ltr">ahmed.salem.shamla@gmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/ahmedsalemshamla" target="_blank" rel="noopener noreferrer"><span lang="en">LinkedIn</span><span class="link-list__value" dir="ltr">ahmedsalemshamla</span></a></li>
+        <li><a href="https://github.com/Ahmed-Salem-Shamla" target="_blank" rel="noopener noreferrer"><span lang="en">GitHub</span><span class="link-list__value" dir="ltr">Ahmed-Salem-Shamla</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© 2026 <span data-l="ar">أحمد سالم شملة</span><span data-l="en">Ahmed Salem Shamla</span></p>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

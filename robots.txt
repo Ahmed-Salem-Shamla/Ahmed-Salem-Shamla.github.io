@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://ahmed-salem-shamla.github.io/sitemap.xml
