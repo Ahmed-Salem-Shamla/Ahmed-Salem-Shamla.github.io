@@ -135,7 +135,7 @@ svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-
 [dir="rtl"] .card__more svg { transform: scaleX(-1); }
 
 /* Contact cards */
-.contacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; max-width: 50rem; margin: 0 auto; padding: 0; list-style: none; }
+.contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; max-width: 75rem; margin: 0 auto; padding: 0; list-style: none; }
 .contact {
   display: flex; align-items: center; gap: 1rem; height: 100%;
   padding: 1.5rem; border-radius: var(--radius); background: var(--surface);
@@ -187,3 +187,5 @@ svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-
   .card:hover .card__image img { transform: none; }
   .hero__art animate, .hero__art animateTransform { display: none; }
 }
+.contacts > li { flex: 0 1 23rem; }
+@media (max-width: 40rem) { .contacts > li { flex-basis: 100%; } }
